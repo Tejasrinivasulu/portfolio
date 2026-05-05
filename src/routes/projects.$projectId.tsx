@@ -25,7 +25,9 @@ export const Route = createFileRoute("/projects/$projectId")({
       <Navbar />
       <div className="pt-40 pb-24 text-center">
         <h1 className="text-4xl font-bold">Project not found</h1>
-        <Link to="/projects" className="mt-6 inline-block text-primary font-semibold">Back to projects</Link>
+        <Link to="/projects" className="mt-6 inline-block text-primary font-semibold">
+          Back to projects
+        </Link>
       </div>
       <Footer />
     </main>
@@ -40,7 +42,10 @@ function ProjectDetail() {
       <Navbar />
       <section className="pt-32 pb-24">
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-          <Link to="/projects" className="inline-flex items-center gap-1.5 text-sm text-primary font-semibold hover:gap-2.5 transition-all">
+          <Link
+            to="/projects"
+            className="inline-flex items-center gap-1.5 text-sm text-primary font-semibold hover:gap-2.5 transition-all"
+          >
             <ArrowLeft className="h-4 w-4" /> All projects
           </Link>
 
@@ -53,15 +58,30 @@ function ProjectDetail() {
 
             <div className="mt-6 flex flex-wrap gap-2">
               {project.tech.map((t) => (
-                <span key={t} className="text-xs px-3 py-1.5 rounded-full bg-accent/60 text-accent-foreground">{t}</span>
+                <span
+                  key={t}
+                  className="text-xs px-3 py-1.5 rounded-full bg-accent/60 text-accent-foreground"
+                >
+                  {t}
+                </span>
               ))}
             </div>
 
             <div className="mt-8 flex flex-wrap gap-3">
-              <a href={project.demo} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 gradient-bg text-primary-foreground px-5 py-3 rounded-xl font-semibold shadow-glow hover-lift">
+              <a
+                href={project.demo}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-2 gradient-bg text-primary-foreground px-5 py-3 rounded-xl font-semibold shadow-glow hover-lift"
+              >
                 <ExternalLink className="h-4 w-4" /> Live Demo
               </a>
-              <a href={project.github} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 glass px-5 py-3 rounded-xl font-semibold hover-lift">
+              <a
+                href={project.github}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-2 glass px-5 py-3 rounded-xl font-semibold hover-lift"
+              >
                 <Github className="h-4 w-4" /> GitHub
               </a>
             </div>

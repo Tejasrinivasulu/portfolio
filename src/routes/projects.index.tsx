@@ -9,7 +9,11 @@ export const Route = createFileRoute("/projects/")({
   head: () => ({
     meta: [
       { title: "All Projects — Boya Teja Srinivasulu" },
-      { name: "description", content: "Browse all projects built by Boya Teja Srinivasulu — full stack web, ML, and hackathon work." },
+      {
+        name: "description",
+        content:
+          "Browse all projects built by Boya Teja Srinivasulu — full stack web, ML, and hackathon work.",
+      },
       { property: "og:title", content: "All Projects — Boya Teja Srinivasulu" },
       { property: "og:description", content: "A complete catalogue of projects." },
     ],
@@ -24,7 +28,10 @@ function AllProjects() {
       <Navbar />
       <section className="pt-32 pb-6">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <Link to="/" className="inline-flex items-center gap-1.5 text-sm text-primary font-semibold hover:gap-2.5 transition-all">
+          <Link
+            to="/"
+            className="inline-flex items-center gap-1.5 text-sm text-primary font-semibold hover:gap-2.5 transition-all"
+          >
             <ArrowLeft className="h-4 w-4" /> Back home
           </Link>
         </div>
