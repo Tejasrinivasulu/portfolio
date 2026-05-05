@@ -9,7 +9,7 @@ const NAV = [
   { id: "skills", label: "Skills" },
   { id: "projects", label: "Projects" },
   { id: "experience", label: "Experience" },
-  { id: "achievements", label: "Achievements" },
+  { id: "achievements", label: "Hackathons" },
   { id: "certificates", label: "Certificates" },
   { id: "contact", label: "Contact" },
 ];
@@ -35,9 +35,7 @@ export function Navbar() {
 
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-50 transition-all ${
-        scrolled ? "py-2" : "py-4"
-      }`}
+      className={`fixed top-0 left-0 right-0 z-50 transition-all ${scrolled ? "py-2" : "py-4"}`}
     >
       <div className={`mx-auto max-w-7xl px-4 sm:px-6 lg:px-8`}>
         <nav
@@ -49,7 +47,7 @@ export function Navbar() {
             <span className="grid h-9 w-9 place-items-center rounded-xl gradient-bg text-primary-foreground shadow-glow">
               <Sparkles className="h-4 w-4" />
             </span>
-            <span className="gradient-text">BT.</span>
+            <span className="gradient-text-static">Boya Teja</span>
           </Link>
 
           <ul className="hidden lg:flex items-center gap-1">

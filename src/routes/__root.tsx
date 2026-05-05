@@ -31,7 +31,11 @@ export const Route = createRootRoute({
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "Boya Teja Srinivasulu — Full Stack Developer" },
-      { name: "description", content: "Portfolio of Boya Teja Srinivasulu, a full stack developer building scalable, modern web apps." },
+      {
+        name: "description",
+        content:
+          "Portfolio of Boya Teja Srinivasulu, a full stack developer building scalable, modern web apps.",
+      },
       { name: "author", content: "Boya Teja Srinivasulu" },
       { property: "og:title", content: "Boya Teja Srinivasulu — Full Stack Developer" },
       { property: "og:description", content: "Portfolio, projects, achievements and contact." },
@@ -42,7 +46,10 @@ export const Route = createRootRoute({
       { rel: "stylesheet", href: appCss },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
-      { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" },
+      {
+        rel: "stylesheet",
+        href: "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap",
+      },
     ],
   }),
   shellComponent: RootShell,
@@ -68,7 +75,7 @@ function RootComponent() {
   return (
     <>
       <Outlet />
-      <Toaster />
+      <Toaster position="bottom-right" />
     </>
   );
 }

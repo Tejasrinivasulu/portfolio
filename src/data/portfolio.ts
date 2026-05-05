@@ -1,10 +1,11 @@
 export const personal = {
   name: "Boya Teja Srinivasulu",
   title: "Full Stack Developer",
-  tagline: "Building scalable and modern web applications.",
+  tagline:
+    "Full Stack Developer passionate about creating reliable and user-friendly web solutions. Skilled in MERN stack technologies and focused on writing clean, maintainable code. Pursuing B.Tech in CSE with a CGPA of 9.06.",
   email: "boyateja3541@gmail.com",
   phone: "+91 93929 99309",
-  resumeUrl: "#",
+  resumeUrl: "/Teja%20Srinivasulu_resume.pdf",
   linkedin: "https://www.linkedin.com/in/boya-teja/",
   github: "https://github.com/Tejasrinivasulu/",
 };
@@ -82,55 +83,77 @@ export type Project = {
 export const projects: Project[] = [
   {
     id: "emergency-funding",
-    title: "Emergency Funding Platform",
-    description: "Crisis-time crowdfunding portal with instant verification and AWS-backed scaling.",
-    longDescription: "Built during NHETIS'25 — an end-to-end emergency funding platform with secure donor flows, KYC verification, real-time analytics, and AWS infrastructure. Won 3rd Prize and AWS Award.",
-    tech: ["React", "Node.js", "MongoDB", "AWS"],
+    title: "StayEase",
+    description:
+      "A smart hostel management platform that simplifies room booking, allocation, and student services.",
+    longDescription:
+      "A smart hostel management platform that simplifies room booking, allocation, and student services.",
+    tech: ["React.js", "Node.js", "Express.js", "MongoDB", "JWT", "Socket.io"],
     demo: "#",
     github: "#",
   },
   {
     id: "borewell-detection",
-    title: "Borewell Water Detection",
-    description: "ML-driven groundwater detection assistant for rural villages.",
-    longDescription: "Selected in IITTNIF Ideathon Top 100. Combines geospatial data and ML predictions to recommend optimal borewell locations.",
-    tech: ["Python", "ML", "React", "MapBox"],
+    title: "Tulynx - Perfume Shop",
+    description:
+      "A modern e-commerce platform for luxury perfumes with a smooth shopping experience.",
+    longDescription:
+      "A modern e-commerce platform for luxury perfumes with a smooth shopping experience.",
+    tech: ["React.js", "Node.js", "Express.js", "MongoDB"],
     demo: "#",
     github: "#",
   },
   {
     id: "campus-connect",
-    title: "Campus Connect",
-    description: "All-in-one student portal for events, clubs, and announcements.",
-    longDescription: "MERN-stack student portal with role-based access, club management, event RSVPs, and a notification system.",
-    tech: ["React", "Express", "MongoDB", "Tailwind"],
+    title: "CraftSense",
+    description:
+      "An e-commerce platform that empowers artisans to sell handcrafted products globally.",
+    longDescription:
+      "An e-commerce platform that empowers artisans to sell handcrafted products globally.",
+    tech: ["React.js", "Node.js", "Express.js", "MongoDB"],
     demo: "#",
     github: "#",
   },
   {
     id: "devboard",
-    title: "DevBoard",
-    description: "Personal developer dashboard with GitHub stats and snippets.",
-    longDescription: "Aggregates GitHub activity, leetcode streaks, and personal code snippets into a single calm dashboard.",
-    tech: ["React", "TypeScript", "Tailwind"],
+    title: "EndoSense Health Tracker",
+    description: "A health tracking application for monitoring mood, stress, and overall wellness.",
+    longDescription:
+      "A health tracking application for monitoring mood, stress, and overall wellness.",
+    tech: ["React.js", "Node.js", "Express.js", "MongoDB"],
     demo: "#",
     github: "#",
   },
   {
     id: "smart-attendance",
-    title: "Smart Attendance",
-    description: "Face-recognition attendance with admin analytics.",
-    longDescription: "Python + OpenCV based face recognition attendance system with a React admin dashboard for analytics.",
-    tech: ["Python", "OpenCV", "React", "Flask"],
+    title: "Chibunova Campus CMS",
+    description:
+      "A campus management system for handling academic and administrative activities efficiently.",
+    longDescription:
+      "A campus management system for handling academic and administrative activities efficiently.",
+    tech: ["React.js", "Node.js", "Express.js", "MongoDB"],
     demo: "#",
     github: "#",
   },
   {
     id: "ecommerce-pink",
-    title: "Blossom — E-commerce",
-    description: "Boutique storefront with cart, payments, and admin.",
-    longDescription: "A full e-commerce experience with product catalog, cart, Stripe checkout, order tracking, and admin dashboard.",
-    tech: ["Next.js", "Stripe", "PostgreSQL"],
+    title: "Samartha Sethu",
+    description:
+      "A real-time food donation platform that connects donors and receivers to reduce food waste.",
+    longDescription:
+      "A real-time food donation platform that connects donors and receivers to reduce food waste.",
+    tech: ["React.js", "Node.js", "Express.js", "MongoDB"],
+    demo: "#",
+    github: "#",
+  },
+  {
+    id: "emergency-funding-platform",
+    title: "Emergency Funding",
+    description:
+      "A platform built to support emergency fundraising with quick and reliable access to funds.",
+    longDescription:
+      "Ensures secure verification and handles large user traffic using cloud-based scalability.",
+    tech: ["React.js", "Node.js", "Express.js", "MongoDB", "AWS"],
     demo: "#",
     github: "#",
   },
@@ -138,63 +161,160 @@ export const projects: Project[] = [
 
 export const experience = [
   {
-    role: "Coordinator",
-    org: "ISTE Student Chapter",
+    role: "Web Development Lead",
+    org: "ISTE Club @ MBU",
     period: "2024 — Present",
-    description: "Lead technical events and workshops, mentor junior members, and coordinate inter-college collaborations.",
+    description:
+      "Leading the web development team at ISTE, building and maintaining web platforms while enhancing user experience and managing technical initiatives.",
+    achievements: [
+      "Developed and maintained the club's website and web features",
+      "Improved UI/UX for better user engagement and accessibility",
+      "Collaborated with teams to support technical events and activities",
+      "Guided members in frontend and web development practices",
+    ],
+    tags: [
+      "Web Development",
+      "Leadership",
+      "Team Management",
+      "UI/UX",
+      "Frontend Development",
+      "Technical Coordination",
+    ],
   },
   {
-    role: "Organizer",
-    org: "Coding Club",
-    period: "2023 — Present",
-    description: "Organized coding contests, weekly DSA sessions, and project showcases for 200+ active members.",
+    role: "Coordinator & Web Team Member",
+    org: "Coding Club @ MBU",
+    period: "2024 — Present",
+    description:
+      "Contributing to website development, involved in organizing hackathons, events, and workshops, along with web activities.",
+    achievements: [
+      "Organized hackathons, workshops, and coding challenges",
+      "Created visual content for 10+ technical events",
+      "Managed and enhanced the club's website and UI",
+      "Improved branding and design consistency",
+    ],
+    tags: ["Web Development", "Team Collaboration", "Teamwork", "Communication"],
   },
 ];
 
 export const achievements = [
   {
-    title: "NHETIS'25 — GRIET, Hyderabad",
+    category: "Competition",
+    title: "NHETIS'25",
+    organization: "GRIET College, Hyderabad",
     badge: "3rd Prize • ₹10,000 + AWS",
     year: "2025",
-    description: "Top 60 out of 250+ teams. Built an Emergency Funding Platform.",
+    description:
+      "Selected among the top 60 teams from 250+ teams in Round 1. Developed an Emergency Funding Platform. Awarded ₹10,000 cash prize and a special AWS consolation award.",
   },
   {
-    title: "Code Rush 2K25 — MBU",
+    category: "Leadership",
+    title: "Code Rush 2K25",
+    organization: "CSE Department, Mohan Babu University",
     badge: "Event Organizer",
     year: "2025",
-    description: "Successfully managed 400+ participants across multiple tracks.",
+    description:
+      "Successfully organized and managed a college-level hackathon with 400+ participants from the department. Managed all event activities, including challenges, registrations, judging, and prizes.",
   },
   {
-    title: "Synapse Hackathon — MBU",
-    badge: "Team Lead",
+    category: "Leadership",
+    title: "Synapse Hackathon",
+    organization: "Coding Club, MBU",
+    badge: "Event Organizer",
     year: "2025",
-    description: "Led the full project lifecycle from ideation to demo day.",
+    description:
+      "Led a team in the Synapse Hackathon, coordinating end-to-end project development under tight deadlines. Managed brainstorming, task allocation, technical planning, prototype building, and the final presentation.",
   },
   {
-    title: "Daksh AI Hackathon — SASTRA University",
+    category: "Competition",
+    title: "Daksh AI Hackathon",
+    organization: "SASTRA University",
     badge: "Top 5 Finalist",
     year: "2024",
-    description: "Built an AI-driven solution recognised in the national finalist round.",
+    description:
+      "Secured position in top 5 teams out of 200+ participants in AI/ML focused hackathon.",
   },
   {
+    category: "Leadership",
     title: "X-HORIZON Hackathon",
+    organization: "Coding Club, MBU",
     badge: "Event Coordinator",
     year: "2025",
-    description: "Coordinated logistics and operations for 500+ participants.",
+    description: "Successfully coordinated and managed technical event with 500+ participants.",
   },
   {
-    title: "IITTNIF Ideathon — IIT Tirupati",
+    category: "Competition",
+    title: "IITTNIF Ideathon",
+    organization: "IIT Tirupati",
     badge: "Top 100 Qualifier",
     year: "2025",
-    description: "Pitched a Borewell Water Detection idea selected from a national pool.",
+    description:
+      'Recognized for the idea "Friendly Borewell Water Detection Device" addressing rural water challenges with low-cost sensor technology.',
   },
 ];
 
 export const certificates = [
-  { title: "Full Stack Web Development", issuer: "Coursera", url: "https://www.linkedin.com" },
-  { title: "AWS Cloud Practitioner Essentials", issuer: "AWS", url: "https://www.linkedin.com" },
-  { title: "Java Programming Masterclass", issuer: "Udemy", url: "https://www.linkedin.com" },
-  { title: "Data Structures & Algorithms", issuer: "GeeksforGeeks", url: "https://www.linkedin.com" },
-  { title: "MongoDB for Developers", issuer: "MongoDB University", url: "https://www.linkedin.com" },
-  { title: "Power BI Data Analyst", issuer: "Microsoft", url: "https://www.linkedin.com" },
+  {
+    category: "Certification",
+    title: "ServiceNow CSA & CAD",
+    issuer: "ServiceNow",
+    description:
+      "Globally recognized certifications validating skills in ServiceNow administration and application development.",
+    url: "https://www.linkedin.com/posts/boya-teja_mbu-servicenow-csa-activity-7456591053656317952-Op2L",
+  },
+  {
+    category: "Certification",
+    title: "AWS Academy Cloud Foundations",
+    issuer: "AWS Academy",
+    description:
+      "Completed foundational AWS cloud course covering core cloud concepts and services.",
+    url: "https://www.linkedin.com/posts/boya-teja_aws-awsacademy-cloudfoundations-activity-7391890355945656320-k71Q",
+  },
+  {
+    category: "Certification",
+    title: "Oracle OCI Generative AI",
+    issuer: "Oracle",
+    description:
+      "Gained hands-on experience in building and deploying AI models on cloud infrastructure.",
+    url: "https://www.linkedin.com/posts/boya-teja_oracle-oci-generativeai-activity-7367179524343529472-TYqL",
+  },
+  {
+    category: "Certification",
+    title: "Microsoft Azure Fundamentals",
+    issuer: "Microsoft",
+    description:
+      "Learned cloud computing concepts, service models, and key benefits of cloud adoption.",
+    url: "https://www.linkedin.com/posts/boya-teja_microsoftazure-cloudcomputing-azurefundamentals-activity-7343991721506086912-VsQs",
+  },
+  {
+    category: "Certification",
+    title: "Figma Bootcamp - LetsUpgrade",
+    issuer: "LetsUpgrade",
+    description: "Completed a hands-on UI/UX design bootcamp focusing on design and prototyping.",
+    url: "https://www.linkedin.com/posts/boya-teja_figma-letsupgrade-uiuxdesign-activity-7352745502565654528-Jbpn",
+  },
+  {
+    category: "Certification",
+    title: "Git & GitHub Bootcamp - LetsUpgrade",
+    issuer: "LetsUpgrade",
+    description:
+      "Learned version control, collaboration, and GitHub workflows through practical training.",
+    url: "https://www.linkedin.com/posts/boya-teja_git-github-versioncontrol-activity-7305929214912798720-c3Vt",
+  },
+  {
+    category: "Achievement",
+    title: "Web Development Intern - Skill Forge",
+    issuer: "Skill Forge",
+    description:
+      "Worked on real-world full-stack projects, improving skills in frontend and backend development.",
+    url: "https://www.linkedin.com/posts/boya-teja_internshipcompleted-webdevelopment-fullstackdeveloper-activity-7183019890541301762-E1d7",
+  },
+  {
+    category: "Achievement",
+    title: "Web Development Internship - ApexPlanet",
+    issuer: "ApexPlanet",
+    description:
+      "Completed internship in PHP & MySQL, gaining hands-on experience in building dynamic web applications.",
+    url: "https://www.linkedin.com/posts/boya-teja_apexplanet-webdevelopment-internshipcompletion-activity-7410614251092054016-YYdK",
+  },
 ];
